@@ -1,0 +1,5 @@
+2026-07-04 07:06:26 | INFO    | trading_bot.cli | Bot starting with args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '-1', 'price': None, 'stop_price': None, 'time_in_force': 'GTC', 'reduce_only': False, 'client_order_id': None, 'status_order_id': None, 'interactive': False, 'log_file': 'validation_error.log', 'log_level': 'INFO', 'dry_run': True, 'api_key': ***REDACTED***, 'api_secret': ***REDACTED***}
+2026-07-04 07:06:26 | WARNING | trading_bot.client | DRY_RUN enabled — no requests will be sent to https://testnet.binancefuture.com. Responses are simulated locally.
+2026-07-04 07:06:26 | INFO    | trading_bot.client | [DRY_RUN] ping -> simulated {} response
+2026-07-04 07:06:26 | INFO    | trading_bot.cli | Connectivity to testnet OK
+2026-07-04 07:06:26 | ERROR   | trading_bot.cli | Validation error: quantity must be greater than zero

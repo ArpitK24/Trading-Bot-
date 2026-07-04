@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+.envrc
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testnet credentials MUST NEVER be committed.
+# Keep *.env out of source control.
+*.env
+
+# Logs are committed for the deliverable; new logs accumulate during use.
+# We keep the demo logs but ignore any local extras.
+logs/*.log
+logs/*.log.*
+!logs/market_order.log
+!logs/limit_order.log
+!logs/stop_order.log
+!logs/validation_error.log
+!logs/bot.log
+!logs/demo_*.log
